@@ -1,0 +1,33 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python testing and cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Local databases
+*.db
+*.sqlite3
+
+# Unused project folder
+/careerpilot-ai/
