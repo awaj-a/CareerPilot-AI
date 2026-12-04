@@ -195,7 +195,7 @@ function Login({ onLogin, onSwitchToRegister, onClose }) {
           <button
             type="submit"
             disabled={loading}
-            className="w-full rounded-lg bg-blue-600 py-3 font-semibold transition hover:bg-blue-700 disabled:opacity-60"
+            className="w-full rounded-lg bg-blue-600 py-3 font-semibold transition hover:bg-blue-700 disabled:opacity-60 !text-white"
           >
             {loading ? "Signing in..." : "Login"}
           </button>

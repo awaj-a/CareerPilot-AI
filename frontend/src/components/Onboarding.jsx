@@ -192,7 +192,7 @@ const handleSubmit = async (e) => {
   <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600/20 text-blue-400">
     ✦
   </div>
-  <span className="text-xl font-bold text-white">
+  <span className="text-xl font-bold !text-white">
     CareerPilot <span className="text-blue-400">AI</span>
   </span>
 </div>
@@ -202,7 +202,7 @@ const handleSubmit = async (e) => {
     YOUR CAREER JOURNEY STARTS HERE
   </p>
 
-  <h1 className="text-4xl font-bold leading-tight text-white sm:text-5xl xl:text-6xl">
+  <h1 className="text-4xl font-bold leading-tight !text-white sm:text-5xl xl:text-6xl">
     Build your career.
     <br />
     <span className="text-blue-400">Own your future.</span>
@@ -220,7 +220,7 @@ const handleSubmit = async (e) => {
           ✦
         </div>
         <div>
-          <h3 className="font-semibold text-white">Resume Analysis</h3>
+          <h3 className="font-semibold !text-white">Resume Analysis</h3>
           <p className="mt-1 text-sm text-slate-400">
             Discover your strengths and improve your resume.
           </p>
@@ -234,7 +234,7 @@ const handleSubmit = async (e) => {
           ✓
         </div>
         <div>
-          <h3 className="font-semibold text-white">Interview Preparation</h3>
+          <h3 className="font-semibold !text-white">Interview Preparation</h3>
           <p className="mt-1 text-sm text-slate-400">
             Practice interviews and track your improvement.
           </p>
@@ -248,7 +248,7 @@ const handleSubmit = async (e) => {
           ↗
         </div>
         <div>
-          <h3 className="font-semibold text-white">Job Matching</h3>
+          <h3 className="font-semibold !text-white">Job Matching</h3>
           <p className="mt-1 text-sm text-slate-400">
             Find opportunities aligned with your skills.
           </p>
@@ -409,7 +409,7 @@ const handleSubmit = async (e) => {
           <button
             type="submit"
             disabled={loading}
-            className="w-full rounded-lg bg-blue-600 py-3 font-semibold text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-60"
+            className="w-full rounded-lg bg-blue-600 py-3 font-semibold !text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-60"
           >
             {loading ? "Creating Profile..." : "Create My Profile"}
           </button>
