@@ -8,10 +8,10 @@ from sqlalchemy.orm import sessionmaker, declarative_base
 load_dotenv()
 
 # Get database URL
-DATABASE_URL = os.getenv("DATABASE_URL")
+DATABASE_URL = os.getenv("NEON_DATABASE_URL")
 
 if not DATABASE_URL:
-    raise ValueError("DATABASE_URL is missing from .env")
+    raise ValueError("NEON_DATABASE_URL is missing from .env")
 
 # Create database engine
 engine = create_engine(DATABASE_URL)

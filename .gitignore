@@ -31,3 +31,12 @@ Thumbs.db
 
 # Unused project folder
 /careerpilot-ai/
+
+# Database backups - contains private user data
+backend/careerpilot_backup.json
+
+# Temporary database scripts
+backend/check_databases.py
+backend/backup_database.py
+# Database migration utility
+backend/migrate_to_neon.py
